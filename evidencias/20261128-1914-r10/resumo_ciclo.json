@@ -1,0 +1,56 @@
+{
+  "cycle_id": "20261128-1914-r10",
+  "data_version": "v1-65ada979",
+  "gatilho": "schedule",
+  "github_run_id": "46180025362",
+  "github_run_url": "https://github.com/danielfercope/ml_ops_eth/actions/runs/46180025362",
+  "commit": "fc166404509641151f88a4a78cc8b3e0b017dca6",
+  "decisao": "mantido",
+  "motivo": "F1_val do vencedor 0.9159 < F1_val do vigente 0.9159 + margem 0.01 (precisava de 0.9259); o vigente foi mantido",
+  "vigente": {
+    "run_id": "bbbb69a8d43847d095fe702b2d9485d4",
+    "modelo": "B",
+    "algoritmo": "xgboost",
+    "treinado_no_ciclo": "20261121-1311-r1",
+    "f1_validacao": 0.9159212880143113,
+    "f1_teste": 0.9158878504672897
+  },
+  "runs_mlflow": [
+    {
+      "etapa": "etl",
+      "modelo": null,
+      "run_id": "b0c3bf2b0c4940f3a9edb3c1bcddf727",
+      "status": "FINISHED"
+    },
+    {
+      "etapa": "votacao_features",
+      "modelo": null,
+      "run_id": "57db3c46f8a643fba97742f2f806dd17",
+      "status": "FINISHED"
+    },
+    {
+      "etapa": "treino_competicao",
+      "modelo": "A",
+      "run_id": "af7c8108ab0d4f2eb70b3802e85756c4",
+      "status": "FINISHED"
+    },
+    {
+      "etapa": "treino_competicao",
+      "modelo": "B",
+      "run_id": "024d7512b0bc448d8e4941eea2b4a250",
+      "status": "FINISHED"
+    },
+    {
+      "etapa": "promocao",
+      "modelo": null,
+      "run_id": "384e5d83c0794062ae0a13b487561573",
+      "status": "FINISHED"
+    },
+    {
+      "etapa": "previsoes",
+      "modelo": null,
+      "run_id": "1e7cb59a80934a73a44ddd362d29978f",
+      "status": "FINISHED"
+    }
+  ]
+}
